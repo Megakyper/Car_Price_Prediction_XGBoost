@@ -4,7 +4,7 @@
 This project builds and compares multiple regression-based machine learning models for predicting used car prices.  
 It includes data preprocessing, feature engineering, model training, evaluation, and visualization to identify the best-performing algorithm.
 
-The key highlight is the **XGBoost Regressor**, a high-performance boosting algorithm, compared alongside **Linear Regression** and **Lasso Regression**.
+The key highlight is the **XGBoost Regressor**, a high-performance boosting algorithm, compared alongside **Linear Regression** 
 
 ## Dataset
 The dataset file `used_csv_data.csv` contains information on used cars such as:
