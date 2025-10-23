@@ -37,8 +37,7 @@ If missing, the script halts and prompts the user with an error message.
 
 ### 4. Model Pipelines
 Three pipelines are configured with preprocessing:
-- **Linear Regression** — baseline model.  
-- **Lasso Regression** — linear model with L1 regularization.  
+- **Linear Regression** — baseline model.   
 - **XGBoost Regressor** — tree-based ensemble learner for non-linear relationships.
 
 ### 5. Model Training and Evaluation
